@@ -10,7 +10,7 @@ import {
     LockKeyhole, MessageSquareText, MonitorSmartphone, PenTool, Pipette, Route, Scissors, Send, Shield, Smartphone, Spline,
     ServerCog, Squircle, SwatchBook, UserCheck, AlarmClock, Coffee, ListTodo, Zap, MessagesSquare,
     CreditCard, Scale, CodeXml, FileLock, Radar, GlobeLock, Keyboard, AudioWaveform, FlaskConical, FerrisWheel, Hourglass,
-    SearchCode, BotOff, Earth, Workflow, Presentation, ImagePlay, SearchCheck,
+    SearchCode, BotOff, FileBraces, Earth, Workflow, Presentation, ImagePlay, SearchCheck,
 } from "lucide-vue-next";
 
 export type CategoryId =
@@ -62,6 +62,7 @@ export const categories: Category[] = [
 export const tools: ToolDef[] = [
     // Development
     { id: "json-formatter", name: "JSON Formatter", category: "development", icon: Braces, keywords: ["json", "prettify", "minify", "validate"], description: "Format, minify, sort and validate JSON, and convert it to YAML.", component: () => import("./development/JsonFormatter.vue") },
+    { id: "json-viewer", name: "JSON Viewer", category: "development", icon: FileBraces, keywords: ["json", "viewer", "tree", "explore", "file", "url", "fetch", "jsonl", "ndjson", "inspect"], description: "Explore JSON from a file, URL or the clipboard as a collapsible, searchable tree.", component: () => import("./development/JsonViewer.vue") },
     { id: "regex-tester", name: "Regex Tester", category: "development", icon: Regex, keywords: ["regexp", "pattern", "match", "replace"], description: "Test a regular expression live with highlighted matches, capture groups and replace.", component: () => import("./development/RegexTester.vue") },
     { id: "json-to-code", name: "JSON to Code", category: "development", icon: FileCode, keywords: ["typescript", "go", "python", "types", "interface", "schema"], description: "Generate TypeScript, Go, Python or JSON Schema types from a JSON sample.", component: () => import("./development/JsonToCode.vue") },
     { id: "json-schema-validator", name: "JSON Schema Validator", category: "development", icon: ShieldCheck, keywords: ["ajv", "schema", "validate"], description: "Validate JSON against a JSON Schema as you type, with paths to each error.", component: () => import("./development/JsonSchemaValidator.vue") },
