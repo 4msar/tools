@@ -1,7 +1,7 @@
 {
   "name": "tool",
   "private": true,
-  "version": "1.0.14",
+  "version": "1.0.15",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -30,6 +30,7 @@
     "@tauri-apps/api": "^2.12.5",
     "@vueuse/core": "^15.0.0",
     "ajv": "^8.20.0",
+    "any-ascii": "^0.3.3",
     "asn1js": "^4.0.0",
     "bcryptjs": "^3.0.3",
     "bowser": "^2.15.0",
@@ -40,8 +41,10 @@
     "fast-xml-parser": "^5.12.0",
     "fflate": "^0.8.3",
     "figlet": "^1.12.0",
+    "franc-min": "^6.2.0",
     "gpt-tokenizer": "^4.1.1",
     "highlight.js": "^11.12.0",
+    "intl-messageformat": "^12.2.1",
     "jose": "^6.2.17",
     "js-yaml": "^5.5.0",
     "json5": "^2.2.3",

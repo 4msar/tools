@@ -11,6 +11,7 @@ import {
     ServerCog, Squircle, SwatchBook, UserCheck, AlarmClock, Coffee, ListTodo, Zap, MessagesSquare,
     CreditCard, Scale, CodeXml, FileLock, Radar, GlobeLock, Keyboard, AudioWaveform, FlaskConical, FerrisWheel, Hourglass,
     SearchCode, BotOff, FileBraces, ScrollText, Earth, Workflow, Presentation, ImagePlay, SearchCheck,
+    Languages, BookA, FileDiff, MessageSquareQuote, ScanSearch, SpellCheck, Gauge, Globe2,
 } from "lucide-vue-next";
 
 export type CategoryId =
@@ -22,6 +23,7 @@ export type CategoryId =
     | "time"
     | "media"
     | "text"
+    | "language"
     | "ai"
     | "utilities"
     | "css"
@@ -50,6 +52,7 @@ export const categories: Category[] = [
     { id: "security", name: "Security", icon: Shield },
     { id: "converters", name: "Converters", icon: ArrowRightLeft },
     { id: "text", name: "Text", icon: Type },
+    { id: "language", name: "Language", icon: Languages },
     { id: "time", name: "Time & Date", icon: Clock3 },
     { id: "media", name: "Media & Color", icon: ImageIcon },
     { id: "css", name: "CSS", icon: Layers },
@@ -120,6 +123,16 @@ export const tools: ToolDef[] = [
     { id: "string-inspector", name: "String Inspector", category: "text", icon: ScanText, keywords: ["count", "words", "characters", "bytes", "unicode"], description: "Count characters, words, lines and bytes, and find hidden Unicode characters.", component: () => import("./text/StringInspector.vue") },
     { id: "line-tools", name: "Line Tools", category: "text", icon: ListOrdered, keywords: ["sort", "dedupe", "unique", "shuffle", "reverse"], description: "Sort, dedupe, trim, reverse, shuffle and filter lines.", component: () => import("./text/LineTools.vue") },
     { id: "ascii-art", name: "ASCII Art Generator", category: "text", icon: ALargeSmall, keywords: ["figlet", "banner", "text art", "ascii", "font"], description: "Turn text into ASCII art banners in 29 FIGlet fonts, ready to paste as a code comment.", component: () => import("./text/AsciiArt.vue") },
+
+    // Language
+    { id: "intl-formatter", name: "Intl Formatter Playground", category: "language", icon: Globe2, keywords: ["intl", "i18n", "l10n", "locale", "number format", "currency", "date format", "plural rules", "relative time", "list format", "collator"], isNew: true, description: "Format numbers, currencies, dates, plurals, lists and relative times for any locale with the Intl API.", component: () => import("./language/IntlFormatter.vue") },
+    { id: "locale-lookup", name: "Locale & Language Codes", category: "language", icon: BookA, keywords: ["bcp 47", "bcp47", "iso 639", "iso 15924", "language code", "locale", "language tag", "script", "region", "country code"], isNew: true, description: "Parse BCP 47 language tags and look up ISO language, script and region codes with their names.", component: () => import("./language/LocaleLookup.vue") },
+    { id: "i18n-diff", name: "i18n File Diff", category: "language", icon: FileDiff, keywords: ["i18n", "translation", "locale file", "missing keys", "json", "yaml", "properties", "po", "gettext", "placeholders"], isNew: true, description: "Compare translation files and find missing, extra and empty keys and mismatched placeholders.", component: () => import("./language/I18nDiff.vue") },
+    { id: "icu-message", name: "ICU MessageFormat Tester", category: "language", icon: MessageSquareQuote, keywords: ["icu", "messageformat", "plural", "select", "i18n", "format.js", "react-intl", "translation"], isNew: true, description: "Write ICU messages with plural and select rules and preview them for any locale and values.", component: () => import("./language/IcuMessage.vue") },
+    { id: "language-detector", name: "Language Detector", category: "language", icon: ScanSearch, keywords: ["detect language", "identify language", "what language", "franc", "language identification"], isNew: true, description: "Detect the language and script of a text on your device, with confidence scores.", component: () => import("./language/LanguageDetector.vue") },
+    { id: "translator", name: "Translator", category: "language", icon: Languages, keywords: ["translate", "translation", "translator", "language", "on-device"], isNew: true, description: "Translate text privately on your device with the browser's built-in translator or a local AI model.", component: () => import("./language/Translator.vue") },
+    { id: "transliteration", name: "Transliteration", category: "language", icon: SpellCheck, keywords: ["transliterate", "romanize", "romanization", "latin", "ascii", "slug", "cyrillic", "greek", "bangla", "accents", "diacritics"], isNew: true, description: "Convert text in any script to Latin letters, strip accents and make URL slugs.", component: () => import("./language/Transliteration.vue") },
+    { id: "readability", name: "Readability & Text Stats", category: "language", icon: Gauge, keywords: ["readability", "flesch", "kincaid", "gunning fog", "smog", "reading time", "grade level", "text statistics"], isNew: true, description: "Score readability (Flesch, Kincaid, Gunning Fog, SMOG) and get reading time and sentence stats.", component: () => import("./language/Readability.vue") },
 
     // Time
     { id: "timestamp-converter", name: "Timestamp Converter", category: "time", icon: Clock, keywords: ["unix", "epoch", "date", "iso"], description: "Convert Unix timestamps and date strings in seconds, milliseconds and more.", component: () => import("./time/TimestampConverter.vue") },

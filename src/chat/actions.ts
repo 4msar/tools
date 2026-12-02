@@ -1,6 +1,7 @@
 import { rankTools } from "./retrieval";
 import { VERB, b64decode, b64encode, cases, fmtMs, hhmm, parseClock, parseDuration, payloadOf, words } from "./parse";
 import { earlyActions, lateActions } from "./actions-more";
+import { languageActions } from "./actions-language";
 
 /**
  * Commands the chat assistant can run directly, e.g. "base64 encode hello" or "start a pomodoro".
@@ -27,6 +28,7 @@ export type Action = (text: string, lower: string) => ActionResult | null | Prom
 const actions: Action[] = [
     // Commands that must win over the general ones below (e.g. bcrypt before hash).
     ...earlyActions,
+    ...languageActions,
 
     // Pomodoro
     async (_t, l) => {

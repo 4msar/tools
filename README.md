@@ -1,12 +1,12 @@
 # DevTools
 
-A collection of 85 free developer tools that run entirely in your browser: JSON, hashes, UUIDs, regex, cron, colors, encoders, AI helpers, productivity timers, and more, plus a chat assistant that runs them for you and a private on-device AI chat. No sign-up and no server. Your data never leaves the tab.
+A collection of 113 free developer tools that run entirely in your browser: JSON, hashes, UUIDs, regex, cron, colors, encoders, translation and i18n, AI helpers, productivity timers, and more, plus a chat assistant that runs them for you and a private on-device AI chat. No sign-up and no server. Your data never leaves the tab.
 
 **Live:** https://tools.msar.me
 
 ## Features
 
-- **101 tools** in 12 categories, each lazy-loaded
+- **113 tools** in 13 categories, each lazy-loaded
 - **Chat assistant** that finds tools and runs them from plain-language commands, then opens the tool with your input filled in (see [Chat assistant](#chat-assistant))
 - **General Chat**: a private AI chat with an open-source model running in the browser (WebLLM + WebGPU). Pick any model from the WebLLM catalog or add a custom MLC model; also available as a tab in the chatbox
 - **Command palette**: press `⌘K` / `Ctrl+K` or `/` to search by name or keyword
@@ -29,6 +29,7 @@ Text after a colon, on the next line, in quotes or in a ``` code block is treate
 | Hashes & IDs     | `SHA-256 of password123` · `md5 hash of hello` · `bcrypt hash of secret` · `crc32 of hello` · `generate 3 uuids` · `uuid v7` · `generate a 24 character password` · `random hex token 32`                                                                         |
 | Code & data      | `format json {"a":1}` · `format sql: select …` · `format css: a{color:red}` · `$.items[*].id on {...}` · `test regex /\d+/g on abc 123` · `json to typescript: {...}` · `html to jsx: <div class="a">`                                                            |
 | Text             | `convert user name to camel case` · `count words in: …` · `how many tokens in: …` · `sort lines:` / `dedupe lines:` (list on the next lines) · `compare` with two code blocks · `ascii art hello` · `redact: …`                                                   |
+| Language         | `translate to german: good morning` · `detect language: …` · `transliterate: Привет` · `slugify: Crème brûlée` · `readability of: …` · `format 1234.5 as eur in de-DE` · `language code for german` · `locale zh-Hant-TW` · `icu: {n, plural, …}` · `missing keys` with two code blocks |
 | Time             | `convert 1700000000 to date` · `current unix timestamp` · `explain cron */5 * * * *` · `what time is it in tokyo` · `3pm utc in tokyo` · `days between 2024-01-01 and 2024-03-01` · `30 days from now` · `start stopwatch`                                        |
 | Numbers & units  | `255 to hex` · `0xff & 0x0f` · `5 km to miles` · `100 f to c` · `16px to rem` · `1920x1080 aspect ratio` · `chmod 755` · `luhn 4111 1111 1111 1111`                                                                                                               |
 | Web & security   | `192.168.1.10/24` · `what is http 418` · `parse user agent Mozilla/5.0 …` · paste a JWT · paste a PEM certificate · `basic auth admin:secret` · `totp JBSWY3DPEHPK3PXP` · `GET https://api.example.com` (opens the request; nothing is sent until you press Send) |
@@ -105,6 +106,17 @@ Tools that need a file, a password or a visual editor (image converter, favicon,
 - **String Inspector**: Count characters, words, lines and bytes, and find hidden Unicode characters.
 - **Line Tools**: Sort, dedupe, trim, reverse, shuffle and filter lines.
 - **ASCII Art Generator**: Turn text into ASCII art banners in 29 FIGlet fonts, ready to paste as a code comment.
+
+### Language
+
+- **Intl Formatter Playground**: Format numbers, currencies, dates, plurals, lists and relative times for any locale with the Intl API.
+- **Locale & Language Codes**: Parse BCP 47 language tags and look up ISO language, script and region codes with their names.
+- **i18n File Diff**: Compare translation files and find missing, extra and empty keys and mismatched placeholders.
+- **ICU MessageFormat Tester**: Write ICU messages with plural and select rules and preview them for any locale and values.
+- **Language Detector**: Detect the language and script of a text on your device, with confidence scores.
+- **Translator**: Translate text privately on your device with the browser's built-in translator or a local AI model.
+- **Transliteration**: Convert text in any script to Latin letters, strip accents and make URL slugs.
+- **Readability & Text Stats**: Score readability (Flesch, Kincaid, Gunning Fog, SMOG) and get reading time and sentence stats.
 
 ### Time & Date
 
