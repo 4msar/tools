@@ -729,6 +729,7 @@ export const lateActions: Action[] = [
             [/\bclean\b.*\b(ai|chatgpt|gpt|llm)\b|\b(ai|chatgpt) text\b/, "ai-text-cleaner", "Opened your text in the AI Text Cleaner."],
             [/\bchunk|\bsplit\b.*\bchunks?\b|\brag\b/, "text-chunker", "Opened your text in the RAG Text Chunker."],
             [/\bprompt template\b|\{\{\s*\w+\s*\}\}/, "prompt-template", "Opened your prompt in the template builder."],
+            [/\b(view|analy[sz]e|parse|open|inspect|read)\b.*\blogs?\b|\blog (file|viewer)\b|\bstack ?trace\b/, "log-viewer", "Opened your log in the Log Viewer."],
             [/\b(jsonl|ndjson|json lines)\b/, "jsonl-validator", "Opened your JSONL in the validator."],
             [/\bjson ?schema\b/, "json-schema-validator", "Opened JSON Schema Validator."],
             [/\b(px|rem)\b.*\bcss\b|\bcss\b.*\b(px|rem)\b/, "px-rem", "Opened your CSS in px ↔ rem."],
