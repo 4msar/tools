@@ -15,6 +15,8 @@
     "postinstall": "git config core.hooksPath .githooks || true",
     "version:minor": "node scripts/bump-version.mjs minor",
     "version:major": "node scripts/bump-version.mjs major",
+    "release:tag": "sh scripts/tag-release.sh",
+    "release:tag:desktop": "sh scripts/tag-release.sh --desktop",
     "bump:skip": "touch \"$(git rev-parse --git-path skip-bump)\" && echo 'Next commit will not bump the version.'"
   },
   "dependencies": {
